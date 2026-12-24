@@ -1,0 +1,9 @@
+# 禁止將 APK 執行檔與任何簽章金鑰送入 Git 歷史（APK 一律走 GitHub Releases 附件）
+*.apk
+*.aab
+*.keystore
+*.jks
+*.properties
+*.env
+.DS_Store
+Thumbs.db
