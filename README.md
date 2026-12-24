@@ -5,7 +5,7 @@
 <h1 align="center">高雄買房生活圈（Android App）</h1>
 
 <p align="center">
-  <strong>一個地址，看懂你的高雄生活圈</strong><br>
+  <strong>一個地址，看懂你的高雄生活圈</strong>（免費・免註冊・無廣告・製作人：腦洞李）<br>
   深度彙整整合十餘個政府與官方公開資料源，一站看懂學區里鄰、四大商圈社區與實價行情、八大生活機能與交通停車
 </p>
 
@@ -167,3 +167,19 @@
 
 > 本儲存庫為公開發佈專用，僅提供 Android APK 下載、QR Code 與完整版本更新日誌。
 > © 2026 腦洞李。官方原始資料權利依各主管機關與資料來源規定。
+
+---
+
+## English Summary
+
+**Kaohsiung Life Map (高雄買房生活圈)** is a free, ad-free, no-registration Android App (APK, 5.1 MB) and web map built by **Naodong Lee (腦洞李)** that aggregates and cross-verifies Taiwan open government datasets for Kaohsiung City. Enter any Kaohsiung address or use GPS to look up 115th academic year elementary/junior-high school zones (38 districts, 902 official villages, 1,127 schools), current household neighborhood boundaries, 18,303 verified POIs within 2 km (markets, malls, clinics, pharmacies, banks/ATMs, parking & EV charging), 2,926 TDX bus stops with routes/fares, 265 live traffic cameras, and community real-estate transaction medians across four major districts (Museum of Fine Arts, Nong 16, Fumin, Fuguo). Data syncs live from the cloud and UI updates install in-app via OTA without reinstalling the APK.
+
+- Official App Download Page: https://khlife.stronghouse2012.com/app
+- Interactive Web Map: https://khlife.stronghouse2012.com
+- Visual Tutorial: https://khlife.stronghouse2012.com/tutorial
+
+---
+
+### 關鍵字索引（Keywords）
+
+`高雄買房生活圈` · `高雄生活圈地圖` · `高雄學區查詢` · `115學年度學區` · `高雄門牌里鄰` · `美術館商圈` · `農16特區` · `富民商圈` · `富國商圈` · `高雄實價登錄地圖` · `高雄社區行情` · `高雄停車充電` · `高雄公車路線` · `TDX 開放資料` · `免費 Android APK` · `腦洞李` · `Kaohsiung school zone map` · `Kaohsiung real estate map` · `Taiwan open data` · `Android APK` · `PWA`
